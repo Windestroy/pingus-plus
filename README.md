@@ -1,21 +1,20 @@
-Pingus (No AI fork)
+Pingus (Attempt to update game)
 ===================
 
 Introduction
 ------------
 
-This fork of Pingus was made due to people not liking the recent direction Pingus has taken with the AI usage.
+This fork of Pingus was made because of a lack of updates.
 
-This also means that this fork has NO AI (unless you're talking about the movement of the pingus, that is a form of 
-"AI" but it has NOTHING to do with stuff like ChatGPT or whatever).
+This was also forked from a Non-AI fork a person named Vaessa Made that tried to remove all code pushed by an LLM such as Anthropic's Claude or OpenAI's ChatGPT
+Both forks came from Ingo Runkhe/Grumbel's original repository.
 
-This was not made to "mock" or "insult" Grumbel for his AI usage or anything like that, even though I don't like
-AI usage, especially for public projects like Pingus.
+This is just an attempt to "revive" the game Or give it more updates.
 
 Pingus
 ======
 
-Introduction
+Introduction (From Grumbel)
 ------------
 
 Pingus is a free Lemmings(tm) clone for GNU/Linux, Win32 and other
