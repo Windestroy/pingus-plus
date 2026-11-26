@@ -1,4 +1,4 @@
-Pingus (Attempt to update game)
+Pingus+ (Attempt to update game)
 ===================
 
 Introduction
